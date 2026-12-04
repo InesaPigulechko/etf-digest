@@ -23,6 +23,15 @@
     }
   },
   "sources": {
+    "hackernews": {
+      "enabled": false
+    },
+    "reddit": {
+      "enabled": false
+    },
+    "telegram": {
+      "enabled": false
+    },
     "rss": [
       {
         "name": "ECB Press",

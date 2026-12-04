@@ -98,6 +98,18 @@ jobs:
           git diff --cached --quiet || git commit -q -m "Digest $(date -u +%Y-%m-%d)"
           git push
 
+      - name: Build website posts from the archive
+        run: uv run python scripts/build_site_posts.py
+
+      - name: Publish website to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./docs
+          publish_branch: gh-pages
+          enable_jekyll: true
+          commit_message: "Site update"
+
       - name: Report failure to Telegram
         if: failure()
         run: >

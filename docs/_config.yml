@@ -1,8 +1,9 @@
 theme: jekyll-theme-cayman
-title: Horizon Daily
-description: AI-curated daily digest of tech and research news
-baseurl: "/Horizon" # the subpath of your site, e.g. /blog
-url: "https://thysrael.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+title: Дайджест ETF
+description: Ежедневная нейтральная сводка новостей об ETF и фондах. Не инвестиционная рекомендация.
+baseurl: "/etf-digest"
+url: "https://inesapigulechko.github.io"
+lang: ru
 
 # Build settings
 markdown: kramdown
@@ -14,6 +15,19 @@ feed:
 exclude:
   - ".github"
   - "node_modules"
+  # Upstream Horizon documentation, not part of this site
+  - "agent-skill.md"
+  - "chatgpt.md"
+  - "configuration.md"
+  - "extractors.md"
+  - "horizon-hub-design.md"
+  - "profiles.md"
+  - "scoring.md"
+  - "scrapers.md"
+  - "twitter-cookies.md"
+  - "feed-en.xml"
+  - "feed-zh.xml"
+  - "debug"
 
 defaults:
   - scope:

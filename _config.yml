@@ -1,0 +1,37 @@
+theme: jekyll-theme-cayman
+title: Дайджест ETF
+description: Ежедневная нейтральная сводка новостей об ETF и фондах. Не инвестиционная рекомендация.
+baseurl: "/etf-digest"
+url: "https://inesapigulechko.github.io"
+lang: ru
+
+# Build settings
+markdown: kramdown
+future: true # Allow future posts to be published
+plugins:
+  - jekyll-feed
+feed:
+  path: feed.xml
+exclude:
+  - ".github"
+  - "node_modules"
+  # Upstream Horizon documentation, not part of this site
+  - "agent-skill.md"
+  - "chatgpt.md"
+  - "configuration.md"
+  - "extractors.md"
+  - "horizon-hub-design.md"
+  - "profiles.md"
+  - "scoring.md"
+  - "scrapers.md"
+  - "twitter-cookies.md"
+  - "feed-en.xml"
+  - "feed-zh.xml"
+  - "debug"
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "default"
